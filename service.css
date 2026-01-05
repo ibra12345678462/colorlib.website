@@ -1,0 +1,80 @@
+.services h2{
+    text-align: center;
+    padding: 50px;
+    margin-top: 40px;
+    font-size: 39px;
+    background-image: url(./assets/images/dot-pattern-png-transparent-background_53876-974532.avif);
+    height: 330px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.section4 {
+    padding: 50px 0px;
+}
+
+.section4 .sec4box1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.section4 .sec4box1 span {
+    color: rgb(74, 113, 203);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.section4 .sec4box1 h1 {
+    font-size: 46px;
+    margin: 10px 0;
+}
+
+.section4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.section4 .sec4box2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 10px 100px;
+}
+
+.section4 .sec4box2 .sec4box2box1 {
+    background-color: #f8f8f8;
+    padding: 20px;
+    height: 350px;
+    width: 230px;
+    text-align: center;
+    border-bottom: 3px solid rgb(74, 113, 203, 0.6);
+}
+
+.section4 .sec4box2 .sec4box2box1 h5 {
+    font-size: 22px;
+   margin: 10px;
+}
+
+.section4 .sec4box2 .sec4box2box1:hover {
+    /* background-color: rgb(230, 230, 230); */
+    border-radius: 20px;
+    border-bottom: 3px solid rgb(74, 113, 203);
+}
+
+.section4 .sec4box2 .sec4box2box1 p {
+    color: gray;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: center;
+  
+}
+
+

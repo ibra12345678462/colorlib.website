@@ -1,0 +1,15 @@
+section h1{
+    text-align: center;
+    padding: 50px;
+    margin-top: 40px;
+    font-size: 39px;
+    background-image: url(./assets/images/dot-pattern-png-transparent-background_53876-974532.avif);
+    height: 330px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   
+}
